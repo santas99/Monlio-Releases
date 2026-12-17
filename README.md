@@ -40,8 +40,6 @@ Monlio — бесплатное русскоязычное приложение 
 
 ## Скачать
 
-## Скачать
-
 [Скачать актуальную версию Monlio](https://github.com/santas99/Monlio-Releases/releases/latest)
 
 Версия 0.11.24. Требуется Android 7.0 или новее.
