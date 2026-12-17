@@ -16,7 +16,7 @@ Monlio — бесплатное приложение для самостояте
 
 ## Скачать
 
-[Официальные релизы Monlio](https://github.com/santas99/Monlio-Mobile-Releases/releases)
+[Официальные релизы Monlio](https://github.com/santas99/Monlio-Releases/releases)
 
 Версия 0.11.23. Требуется Android 7.0 или новее.
 
