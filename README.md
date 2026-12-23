@@ -37,6 +37,27 @@ Monlio — бесплатное русскоязычное приложение 
 </p>
 
 [Все скриншоты, включая тёмную тему и настройки](docs/screenshots/README.md). На изображениях используются демонстрационные финансовые данные.
+## Скриншоты Windows
+
+<p align="center">
+  <a href="docs/screenshots-windows/01-summary.png">
+    <img src="docs/screenshots-windows/01-summary.png" alt="Сводка" width="48%">
+  </a>
+  <a href="docs/screenshots-windows/02-accounts.png">
+    <img src="docs/screenshots-windows/02-accounts.png" alt="Счета" width="48%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="docs/screenshots-windows/03-operations.png">
+    <img src="docs/screenshots-windows/03-operations.png" alt="Журнал операций" width="48%">
+  </a>
+  <a href="docs/screenshots-windows/04-credit-cards.png">
+    <img src="docs/screenshots-windows/04-credit-cards.png" alt="Кредитные карты" width="48%">
+  </a>
+</p>
+
+[Все скриншоты Windows](docs/screenshots-windows/README.md).
 
 ## Скачать Monlio
 
