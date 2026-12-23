@@ -1,0 +1,1 @@
+# Скриншоты Monlio для Windows
